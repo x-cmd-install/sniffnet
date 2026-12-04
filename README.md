@@ -38,22 +38,22 @@ Total: **31,757** lines of code across **472** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 43,475 · **Forks**: 2,032 · **Open issues**: 385 · **Contributors**: 85
+- **Stars**: 43,487 · **Forks**: 2,033 · **Open issues**: 385 · **Contributors**: 85
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 607 · **Open PRs**: 11 · **Closed issues**: 336 · **Open issues**: 49 · **Commits**: 3326
+- **Releases**: 19 · **Merged PRs**: 607 · **Open PRs**: 12 · **Closed issues**: 336 · **Open issues**: 49 · **Commits**: 3326
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 17 | 5 | 5 | 3 | 44 |
-| last60d | 2026-10-03 | 1 | 37 | 5 | 9 | 4 | 96 |
-| 90d | 2026-09-03 | 1 | 47 | 5 | 10 | 4 | 139 |
-| last180d | 2026-06-05 | 2 | 81 | 11 | 26 | 6 | 299 |
-| 360d | 2025-12-07 | 3 | 139 | 11 | 64 | 25 | 602 |
-| last720d | 2024-12-12 | 7 | 284 | 11 | 148 | 37 | 1476 |
+| 30d | 2026-11-04 | 1 | 17 | 6 | 5 | 3 | 44 |
+| last60d | 2026-10-05 | 1 | 36 | 6 | 9 | 4 | 96 |
+| 90d | 2026-09-05 | 1 | 46 | 6 | 10 | 4 | 139 |
+| last180d | 2026-06-07 | 2 | 81 | 12 | 25 | 6 | 299 |
+| 360d | 2025-12-09 | 3 | 139 | 12 | 64 | 25 | 602 |
+| last720d | 2024-12-14 | 7 | 284 | 12 | 146 | 36 | 1472 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for sniffnet lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:53:40Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:38:35Z._
