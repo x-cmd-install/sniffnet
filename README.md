@@ -14,11 +14,11 @@ x install sniffnet
 
 ## Code insight
 
-Total: **31,757** lines of code across **472** files in the top 5 languages.
+Total: **31,787** lines of code across **472** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 29,850 | 2,421 | 2,952 | 168 |
+| Rust | 29,880 | 2,421 | 2,952 | 168 |
 | Svg | 1,437 | 4 | 4 | 286 |
 | Toml | 276 | 19 | 44 | 13 |
 | Python | 131 | 10 | 20 | 1 |
@@ -33,27 +33,27 @@ Total: **31,757** lines of code across **472** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.0` (2026-11-16)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-10
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 43,797 · **Forks**: 2,052 · **Open issues**: 386 · **Contributors**: 85
+- **Stars**: 43,811 · **Forks**: 2,055 · **Open issues**: 386 · **Contributors**: 86
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 607 · **Open PRs**: 13 · **Closed issues**: 336 · **Open issues**: 50 · **Commits**: 3326
+- **Releases**: 19 · **Merged PRs**: 611 · **Open PRs**: 10 · **Closed issues**: 339 · **Open issues**: 47 · **Commits**: 3334
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 11 | 7 | 4 | 4 | 26 |
-| last60d | 2026-10-11 | 1 | 32 | 7 | 9 | 5 | 79 |
-| 90d | 2026-09-11 | 1 | 44 | 7 | 9 | 5 | 121 |
-| last180d | 2026-06-13 | 2 | 79 | 13 | 25 | 7 | 294 |
-| 360d | 2025-12-15 | 3 | 135 | 13 | 64 | 26 | 589 |
-| last720d | 2024-12-20 | 7 | 281 | 13 | 144 | 36 | 1464 |
+| 30d | 2026-11-11 | 1 | 15 | 4 | 6 | 1 | 30 |
+| last60d | 2026-10-12 | 1 | 36 | 4 | 12 | 2 | 83 |
+| 90d | 2026-09-12 | 1 | 47 | 4 | 12 | 2 | 125 |
+| last180d | 2026-06-14 | 2 | 81 | 10 | 26 | 4 | 298 |
+| 360d | 2025-12-16 | 3 | 139 | 10 | 67 | 23 | 593 |
+| last720d | 2024-12-21 | 7 | 285 | 10 | 147 | 33 | 1472 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for sniffnet lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:55:41Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:19:06Z._
