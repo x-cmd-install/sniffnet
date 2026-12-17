@@ -38,7 +38,7 @@ Total: **31,819** lines of code across **472** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 43,908 · **Forks**: 2,017 · **Open issues**: 386 · **Contributors**: 87
+- **Stars**: 43,935 · **Forks**: 2,009 · **Open issues**: 386 · **Contributors**: 87
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **31,819** lines of code across **472** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 12 | 3 | 3 | 1 | 17 |
-| last60d | 2026-10-17 | 1 | 34 | 4 | 12 | 2 | 65 |
-| 90d | 2026-09-17 | 1 | 46 | 4 | 12 | 2 | 117 |
-| last180d | 2026-06-19 | 2 | 82 | 10 | 25 | 4 | 299 |
-| 360d | 2025-12-21 | 3 | 139 | 10 | 66 | 21 | 556 |
-| last720d | 2024-12-26 | 7 | 286 | 10 | 147 | 33 | 1474 |
+| 30d | 2026-11-17 | 0 | 11 | 3 | 3 | 1 | 17 |
+| last60d | 2026-10-18 | 1 | 32 | 4 | 12 | 2 | 65 |
+| 90d | 2026-09-18 | 1 | 46 | 4 | 12 | 2 | 117 |
+| last180d | 2026-06-20 | 2 | 82 | 10 | 25 | 4 | 299 |
+| 360d | 2025-12-22 | 3 | 139 | 10 | 66 | 21 | 556 |
+| last720d | 2024-12-27 | 7 | 286 | 10 | 147 | 33 | 1474 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for sniffnet lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:11:58Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:17:25Z._
