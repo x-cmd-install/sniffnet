@@ -1,10 +1,3 @@
-- repo: crates_io
-  srcname: sniffnet
-  visiblename: sniffnet
-  version: 1.6.0
-  origversion: null
-  status: newest
-  summary: Application to comfortably monitor your network traffic
 - repo: alt_p11
   srcname: sniffnet
   binnames:
@@ -37,17 +30,6 @@
     - Apache-2.0 or MIT
   categories:
     - Networking/Other
-- repo: stalix_dev
-  srcname: bin/sniff/net
-  binname: bin/sniff/net
-  visiblename: bin/sniff/net
-  version: 1.6.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: arch
   subrepo: extra
   srcname: sniffnet
@@ -60,25 +42,19 @@
   licenses:
     - Apache-2.0
     - MIT
-- repo: aur
-  srcname: sniffnet-bin
-  binname: sniffnet-bin
-  visiblename: sniffnet-bin
-  version: 1.5.0
-  origversion: 1.5.0-1
-  status: outdated
-  summary: Comfortably monitor your network traffic (prebuilt binary)
-  maintainers:
-    - rvn0xsy@aur
-  licenses:
-    - Apache-2.0
-    - MIT
+- repo: crates_io
+  srcname: sniffnet
+  visiblename: sniffnet
+  version: 1.6.0
+  origversion: null
+  status: newest
+  summary: Application to comfortably monitor your network traffic
 - repo: freebsd
   srcname: net/sniffnet
   binname: sniffnet
   visiblename: net/sniffnet
   version: 1.6.0
-  origversion: null
+  origversion: 1.6.0_1
   status: newest
   summary: Comfortably monitor your Internet traffic
   maintainers:
@@ -120,9 +96,9 @@
   srcname: sniffnet
   binname: sniffnet
   visiblename: sniffnet
-  version: 1.5.1
-  origversion: 1.5.1-1
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
   summary: Application to comfortably monitor your network traffic
   licenses:
     - Apache-2.0
@@ -204,19 +180,6 @@
   licenses:
     - MIT
     - Apache-2.0
-- repo: t2
-  srcname: sniffnet
-  visiblename: sniffnet
-  version: 1.6.0
-  origversion: null
-  status: newest
-  summary: Comfortably monitor your Internet traffic
-  maintainers:
-    - rene@exactco.de
-  licenses:
-    - MIT APL
-  categories:
-    - extra/network
 - repo: nix_stable_26_05
   srcname: sniffnet
   visiblename: sniffnet
@@ -367,6 +330,30 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
+- repo: stalix_dev
+  srcname: bin/sniff/net
+  binname: bin/sniff/net
+  visiblename: bin/sniff/net
+  version: 1.6.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: t2
+  srcname: sniffnet
+  visiblename: sniffnet
+  version: 1.6.0
+  origversion: null
+  status: newest
+  summary: Comfortably monitor your Internet traffic
+  maintainers:
+    - rene@exactco.de
+  licenses:
+    - MIT APL
+  categories:
+    - extra/network
 - repo: terra_rawhide
   srcname: sniffnet
   binname: sniffnet
