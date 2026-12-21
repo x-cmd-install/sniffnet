@@ -38,22 +38,22 @@ Total: **31,819** lines of code across **472** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 44,063 · **Forks**: 2,017 · **Open issues**: 386 · **Contributors**: 87
+- **Stars**: 44,118 · **Forks**: 2,018 · **Open issues**: 386 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 613 · **Open PRs**: 11 · **Closed issues**: 339 · **Open issues**: 47 · **Commits**: 3338
+- **Releases**: 19 · **Merged PRs**: 613 · **Open PRs**: 10 · **Closed issues**: 339 · **Open issues**: 47 · **Commits**: 3338
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 8 | 4 | 1 | 1 | 17 |
-| last60d | 2026-10-21 | 1 | 30 | 5 | 11 | 2 | 65 |
-| 90d | 2026-09-21 | 1 | 45 | 5 | 12 | 2 | 117 |
-| last180d | 2026-06-23 | 2 | 82 | 11 | 23 | 4 | 299 |
-| 360d | 2025-12-25 | 3 | 139 | 11 | 65 | 19 | 556 |
-| last720d | 2024-12-30 | 7 | 286 | 11 | 147 | 33 | 1472 |
+| 30d | 2026-11-21 | 0 | 8 | 3 | 0 | 1 | 8 |
+| last60d | 2026-10-22 | 1 | 30 | 4 | 11 | 2 | 59 |
+| 90d | 2026-09-22 | 1 | 45 | 4 | 12 | 2 | 116 |
+| last180d | 2026-06-24 | 2 | 82 | 10 | 23 | 4 | 297 |
+| 360d | 2025-12-26 | 3 | 139 | 10 | 65 | 19 | 538 |
+| last720d | 2024-12-31 | 7 | 286 | 10 | 147 | 33 | 1472 |
 
 ## Release assets
 
@@ -75,6 +75,16 @@ Total: **31,819** lines of code across **472** files in the top 5 languages.
 | [Sniffnet_Windows_x64.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_x64.msi) | 17.4 MiB | `native/win/x64` |
 | [Sniffnet_Windows_x86.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_x86.msi) | 16.8 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **35** distros on [repology.org](https://repology.org/project/sniffnet). **18** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.6.0` | ✅ latest |
+| Homebrew | `1.6.0` | ✅ latest |
+| Nix unstable | `1.5.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for sniffnet lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sniffnet` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +94,4 @@ Install metadata for sniffnet lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:10:52Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:47:56Z._
