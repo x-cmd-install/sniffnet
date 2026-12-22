@@ -38,7 +38,7 @@ x install sniffnet
 
 ## 流行度
 
-- **Star**: 44,118 · **Fork**: 2,018 · **开放 issue**: 386 · **贡献者**: 87
+- **Star**: 44,145 · **Fork**: 2,017 · **开放 issue**: 386 · **贡献者**: 87
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install sniffnet
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 8 | 3 | 0 | 1 | 8 |
-| last60d | 2026-10-22 | 1 | 30 | 4 | 11 | 2 | 59 |
-| 90d | 2026-09-22 | 1 | 45 | 4 | 12 | 2 | 116 |
-| last180d | 2026-06-24 | 2 | 82 | 10 | 23 | 4 | 297 |
-| 360d | 2025-12-26 | 3 | 139 | 10 | 65 | 19 | 538 |
-| last720d | 2024-12-31 | 7 | 286 | 10 | 147 | 33 | 1472 |
+| 30d | 2026-11-22 | 0 | 7 | 3 | 0 | 1 | 8 |
+| last60d | 2026-10-23 | 1 | 28 | 4 | 10 | 1 | 59 |
+| 90d | 2026-09-23 | 1 | 45 | 4 | 12 | 2 | 116 |
+| last180d | 2026-06-25 | 2 | 82 | 9 | 23 | 4 | 297 |
+| 360d | 2025-12-27 | 3 | 139 | 10 | 65 | 19 | 538 |
+| last720d | 2025-01-01 | 7 | 285 | 10 | 147 | 33 | 1470 |
 
 ## Release 资产
 
@@ -75,16 +75,6 @@ x install sniffnet
 | [Sniffnet_Windows_x64.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_x64.msi) | 17.4 MiB | `native/win/x64` |
 | [Sniffnet_Windows_x86.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_x86.msi) | 16.8 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/sniffnet) 上共有 **35** 个发行版报告此项目。**18** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.6.0` | ✅ latest |
-| Homebrew | `1.6.0` | ✅ latest |
-| Nix unstable | `1.5.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 sniffnet 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `sniffnet` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -94,4 +84,4 @@ sniffnet 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:47:56Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:51:56Z._
